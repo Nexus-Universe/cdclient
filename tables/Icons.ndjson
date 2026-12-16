@@ -3276,6 +3276,7 @@
 {"IconID": 4736, "IconPath": "..\\..\\textures/ui/missioncomics/Wonderland/Nimbus_Station/Task_Icons/mission_835.dds", "IconName": null}
 {"IconID": 4737, "IconPath": "..\\..\\textures/ui/missioncomics/Wonderland/VE_Instance/task_icons/mission_1247.dds", "IconName": null}
 {"IconID": 4738, "IconPath": "..\\..\\textures/ui/missioncomics/Wonderland/Forbidden_valley/Task_icons/Echs_Ray.dds", "IconName": null}
+{"IconID": 4741, "IconPath": null, "IconName": null}
 {"IconID": 4760, "IconPath": "..\\..\\textures\\ui\\news\\Alligator_Pet_News.dds", "IconName": null}
 {"IconID": 4761, "IconPath": "..\\..\\textures\\ui\\missions\\Mission Tooltips\\Zephyr.dds", "IconName": null}
 {"IconID": 4762, "IconPath": "..\\..\\textures\\ui\\missioncomics\\nexus_tower\\hud_icons\\mission_kepiicon.dds", "IconName": null}
@@ -3304,3 +3305,31 @@
 {"IconID": 4785, "IconPath": "..\\..\\textures\\nu_content\\ui\\missions\\secret_ingredient.dds", "IconName": null}
 {"IconID": 4786, "IconPath": "..\\..\\textures\\nu_content\\ui\\missions\\johnnyumami_big.dds", "IconName": null}
 {"IconID": 4787, "IconPath": "..\\..\\textures\\nu_content\\ui\\missions\\kobbletoothgetter_tooltip.dds", "IconName": null}
+{"IconID": 4789, "IconPath": "..\\..\\textures\\nu_content\\ui\\inventory\\skills\\bunker_down.dds", "IconName": null}
+{"IconID": 4790, "IconPath": "..\\..\\textures\\nu_content\\ui\\inventory\\skills\\multiheal_with_shield.dds", "IconName": null}
+{"IconID": 4791, "IconPath": "..\\..\\textures\\nu_content\\ui\\inventory\\skills\\armor_repair_overtime.dds", "IconName": null}
+{"IconID": 4792, "IconPath": "..\\..\\textures\\nu_content\\ui\\inventory\\factiontooltiprollovers\\apple_warrior.dds", "IconName": null}
+{"IconID": 4793, "IconPath": "..\\..\\textures\\nu_content\\ui\\inventory\\skills\\health_heal_overtime.dds", "IconName": null}
+{"IconID": 4794, "IconPath": "..\\..\\textures\\nu_content\\ui\\inventory\\skills\\battle_frenzy.dds", "IconName": null}
+{"IconID": 4795, "IconPath": "..\\..\\textures\\nu_content\\ui\\inventory\\consumables\\assemblyfruit.dds", "IconName": null}
+{"IconID": 4796, "IconPath": "..\\..\\textures\\nu_content\\ui\\inventory\\consumables\\sentinelfruit.dds", "IconName": null}
+{"IconID": 4797, "IconPath": "..\\..\\textures\\nu_content\\ui\\inventory\\consumables\\paradoxfruit.dds", "IconName": null}
+{"IconID": 4798, "IconPath": "..\\..\\textures\\nu_content\\ui\\inventory\\consumables\\venturefruit.dds", "IconName": null}
+{"IconID": 4799, "IconPath": "..\\..\\textures\\nu_content\\ui\\missions\\starbase_hat_big.dds", "IconName": null}
+{"IconID": 4800, "IconPath": "..\\..\\textures\\nu_content\\ui\\inventory\\consumables\\starchart.dds", "IconName": null}
+{"IconID": 4801, "IconPath": "..\\..\\textures\\nu_content\\ui\\inventory\\hands\\satcore2.dds", "IconName": null}
+{"IconID": 4802, "IconPath": "..\\..\\textures\\nu_content\\ui\\inventory\\consumables\\spinner_gyroscope.dds", "IconName": null}
+{"IconID": 4803, "IconPath": "..\\..\\textures\\nu_content\\ui\\missions\\mrree_unknown.dds", "IconName": null}
+{"IconID": 4804, "IconPath": "..\\..\\textures\\nu_content\\ui\\missions\\rolly_jodger_tooltip.dds", "IconName": null}
+{"IconID": 4805, "IconPath": "..\\..\\textures\\ui\\inventory\\models\\rew_bamboo_small.dds", "IconName": null}
+{"IconID": 4806, "IconPath": "..\\..\\textures\\ui\\inventory\\models\\rew_bamboo_medium.dds", "IconName": null}
+{"IconID": 4807, "IconPath": "..\\..\\textures\\ui\\inventory\\models\\rew_bamboo_large.dds", "IconName": null}
+{"IconID": 4808, "IconPath": "..\\..\\textures/ng_ninjago/ui/inventory/models/Rew_NinjagoMonastery_Gate_Small2.dds", "IconName": null}
+{"IconID": 4809, "IconPath": "..\\..\\textures/auramar/ui/inventory/Faction Kits/Fackit_SummonerValiant_Master.dds", "IconName": null}
+{"IconID": 4810, "IconPath": "..\\..\\textures\\nu_content\\ui\\inventory\\consumables\\hotwirekit.dds", "IconName": null}
+{"IconID": 4811, "IconPath": "..\\..\\textures\\nu_content\\ui\\inventory\\skills\\sir_sternum.dds", "IconName": null}
+{"IconID": 4812, "IconPath": "..\\..\\textures\\nu_content\\ui\\inventory\\hands\\jar_offhand.dds", "IconName": null}
+{"IconID": 4813, "IconPath": "..\\..\\textures\\nu_content\\ui\\inventory\\skills\\gravity_hurts.dds", "IconName": null}
+{"IconID": 4814, "IconPath": "..\\..\\textures\\nu_content\\ui\\missions\\garygrogowitz_big.dds", "IconName": null}
+{"IconID": 4815, "IconPath": "..\\..\\textures\\nu_content\\ui\\inventory\\hands\\satcore1.dds", "IconName": null}
+{"IconID": 4816, "IconPath": "..\\..\\textures\\nu_content\\ui\\inventory\\skills\\explosive_escapade.dds", "IconName": null}

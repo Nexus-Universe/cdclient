@@ -173,3 +173,4 @@
 {"GroupID": 204, "Description": "ITEM_NEW_RIGHTHAND", "Pos_X": 0.0, "Pos_Y": 0.0, "Pos_Z": -0.14399999380111694, "Rot_X": 85.5, "Rot_Y": 0.0, "Rot_Z": -90.0}
 {"GroupID": 203, "Description": "ITEM_NEW_LEFTHAND", "Pos_X": 0.0, "Pos_Y": 0.0, "Pos_Z": 0.143999993801117, "Rot_X": -90.0, "Rot_Y": 0.0, "Rot_Z": 90.0}
 {"GroupID": 209, "Description": "ITEM_APPLE_HELM", "Pos_X": 0.0, "Pos_Y": -0.515000003576279, "Pos_Z": 0.0, "Rot_X": 0.0, "Rot_Y": 0.0, "Rot_Z": 0.0}
+{"GroupID": 237, "Description": "ITEM_TURKEY_TAIL", "Pos_X": 0.145999997854233, "Pos_Y": 0.0, "Pos_Z": 0.0399999991059303, "Rot_X": 0.0, "Rot_Y": 90.0, "Rot_Z": 0.0}

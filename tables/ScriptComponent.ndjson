@@ -1484,4 +1484,7 @@
 {"id": 1747, "script_name": null, "client_script_name": "scripts\\02_client\\Map\\AG\\L_NPC_SKYLANE_CLIENT.lua"}
 {"id": 1775, "script_name": "scripts\\EquipmentScripts\\StunImmunity.lua", "client_script_name": "scripts\\EquipmentScripts\\StunImmunity.lua"}
 {"id": 1776, "script_name": "scripts\\02_server\\Enemy\\General\\L_SUSPEND_LUA_AI.lua", "client_script_name": null}
+{"id": 1779, "script_name": "scripts\\equipmenttriggers\\obyxshardpack.lua", "client_script_name": null}
 {"id": 49021, "script_name": "scripts\\ai\\AG\\L_AG_DARK_SPIDERLING.lua", "client_script_name": "scripts\\02_client\\Enemy\\Generic\\L_MAELSTROM_DRAGON_CLIENT.lua"}
+{"id": 49123, "script_name": null, "client_script_name": "scripts\\02_client\\Map\\fv\\l_gary_footrace.lua"}
+{"id": 49183, "script_name": "scripts\\EquipmentScripts\\StunImmunity.lua", "client_script_name": null}

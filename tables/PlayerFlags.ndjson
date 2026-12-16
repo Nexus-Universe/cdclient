@@ -413,3 +413,8 @@
 {"id": 1017, "SessionOnly": 0, "OnlySetByServer": 0, "SessionZoneOnly": 0}
 {"id": 1018, "SessionOnly": 0, "OnlySetByServer": 0, "SessionZoneOnly": 0}
 {"id": 1019, "SessionOnly": 0, "OnlySetByServer": 0, "SessionZoneOnly": 0}
+{"id": 300, "SessionOnly": 1, "OnlySetByServer": 0, "SessionZoneOnly": 0}
+{"id": 301, "SessionOnly": 1, "OnlySetByServer": 0, "SessionZoneOnly": 0}
+{"id": 302, "SessionOnly": 1, "OnlySetByServer": 0, "SessionZoneOnly": 0}
+{"id": 303, "SessionOnly": 1, "OnlySetByServer": 0, "SessionZoneOnly": 0}
+{"id": 304, "SessionOnly": 1, "OnlySetByServer": 0, "SessionZoneOnly": 0}

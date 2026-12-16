@@ -271,3 +271,7 @@
 {"ID": 344, "messageType": 1, "notificationGroup": 1, "missionID": 1479, "attachmentLOT": 0, "localize": 1, "locStatus": 2, "gate_version": "freetrial"}
 {"ID": 345, "messageType": 1, "notificationGroup": 1, "missionID": 1488, "attachmentLOT": 0, "localize": 1, "locStatus": 2, "gate_version": "freetrial"}
 {"ID": 2103, "messageType": 1, "notificationGroup": 1, "missionID": 2103, "attachmentLOT": 49043, "localize": 1, "locStatus": 2, "gate_version": "freetrial"}
+{"ID": 2132, "messageType": 1, "notificationGroup": 1, "missionID": 2132, "attachmentLOT": null, "localize": 1, "locStatus": 2, "gate_version": null}
+{"ID": 2133, "messageType": 1, "notificationGroup": 1, "missionID": 2133, "attachmentLOT": 49043, "localize": 1, "locStatus": 2, "gate_version": null}
+{"ID": 2136, "messageType": 1, "notificationGroup": 1, "missionID": 2136, "attachmentLOT": 49043, "localize": 1, "locStatus": 2, "gate_version": null}
+{"ID": 2141, "messageType": 1, "notificationGroup": 1, "missionID": 2141, "attachmentLOT": 49043, "localize": 1, "locStatus": 0, "gate_version": null}

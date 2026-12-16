@@ -60,8 +60,8 @@
 {"id": 60, "type": 7, "targetLOT": "496", "targetGroup": null, "targetCount": 1, "iconID": 3547, "localize": 1, "validContexts": 253, "locStatus": 2, "gate_version": null}
 {"id": 61, "type": 7, "targetLOT": "322", "targetGroup": null, "targetCount": null, "iconID": null, "localize": 0, "validContexts": 253, "locStatus": 0, "gate_version": null}
 {"id": 62, "type": 0, "targetLOT": "7994", "targetGroup": null, "targetCount": null, "iconID": null, "localize": 0, "validContexts": 252, "locStatus": 0, "gate_version": null}
-{"id": 63, "type": 0, "targetLOT": "2641,2642,1889", "targetGroup": null, "targetCount": 1, "iconID": 3569, "localize": 1, "validContexts": 253, "locStatus": 2, "gate_version": null}
-{"id": 64, "type": 1, "targetLOT": "2641,2642,1889", "targetGroup": null, "targetCount": 1, "iconID": 3569, "localize": 1, "validContexts": 253, "locStatus": 2, "gate_version": null}
+{"id": 63, "type": 0, "targetLOT": "2641,2642,1889,49058,49067", "targetGroup": null, "targetCount": 1, "iconID": 3569, "localize": 1, "validContexts": 253, "locStatus": 2, "gate_version": null}
+{"id": 64, "type": 1, "targetLOT": "2641,2642,1889,49058,49067", "targetGroup": null, "targetCount": 1, "iconID": 3569, "localize": 1, "validContexts": 253, "locStatus": 2, "gate_version": null}
 {"id": 65, "type": 14, "targetLOT": "1,33", "targetGroup": null, "targetCount": null, "iconID": null, "localize": 0, "validContexts": 253, "locStatus": 0, "gate_version": null}
 {"id": 66, "type": 15, "targetLOT": "1,33", "targetGroup": null, "targetCount": null, "iconID": null, "localize": 0, "validContexts": 253, "locStatus": 0, "gate_version": null}
 {"id": 67, "type": 16, "targetLOT": "1", "targetGroup": null, "targetCount": null, "iconID": null, "localize": 0, "validContexts": 253, "locStatus": 0, "gate_version": null}
@@ -95,7 +95,7 @@
 {"id": 95, "type": 7, "targetLOT": "870", "targetGroup": null, "targetCount": null, "iconID": 3523, "localize": 1, "validContexts": 253, "locStatus": 2, "gate_version": null}
 {"id": 96, "type": 0, "targetLOT": "2963,3014,3015,3016", "targetGroup": null, "targetCount": 1, "iconID": 2867, "localize": 1, "validContexts": 253, "locStatus": 2, "gate_version": null}
 {"id": 97, "type": 6, "targetLOT": "377", "targetGroup": null, "targetCount": null, "iconID": 3715, "localize": 1, "validContexts": 253, "locStatus": 2, "gate_version": null}
-{"id": 98, "type": 0, "targetLOT": "2633,1890,2632,2633,2635,2979,6746,6794,6795", "targetGroup": null, "targetCount": null, "iconID": null, "localize": 1, "validContexts": 253, "locStatus": 2, "gate_version": null}
+{"id": 98, "type": 0, "targetLOT": "2633,1890,2632,2633,2635,2979,6746,6794,6795,49067", "targetGroup": null, "targetCount": null, "iconID": null, "localize": 1, "validContexts": 253, "locStatus": 2, "gate_version": null}
 {"id": 99, "type": 2, "targetLOT": "6194", "targetGroup": null, "targetCount": 5, "iconID": 2926, "localize": 1, "validContexts": 253, "locStatus": 2, "gate_version": null}
 {"id": 100, "type": 2, "targetLOT": "7436", "targetGroup": null, "targetCount": 1, "iconID": null, "localize": 1, "validContexts": 253, "locStatus": 2, "gate_version": null}
 {"id": 101, "type": 2, "targetLOT": "7437", "targetGroup": null, "targetCount": 1, "iconID": null, "localize": 1, "validContexts": 253, "locStatus": 2, "gate_version": null}
@@ -320,7 +320,7 @@
 {"id": 332, "type": 7, "targetLOT": "1964", "targetGroup": null, "targetCount": null, "iconID": null, "localize": 1, "validContexts": 255, "locStatus": 0, "gate_version": "njhub"}
 {"id": 333, "type": 7, "targetLOT": "1785", "targetGroup": null, "targetCount": null, "iconID": 4580, "localize": 1, "validContexts": 255, "locStatus": 1, "gate_version": "njhub"}
 {"id": 334, "type": 6, "targetLOT": "1785", "targetGroup": null, "targetCount": null, "iconID": 4580, "localize": 1, "validContexts": 255, "locStatus": 1, "gate_version": "njhub"}
-{"id": 336, "type": 0, "targetLOT": "16616,16615,16614,16613,16612,16611,16610,16609,16608,16607,16606,16605,16277,16276,16272,16271,16270,16269,16268,16267,16266,14173,14172,14136,12659,12658,12657,12656", "targetGroup": null, "targetCount": null, "iconID": null, "localize": 1, "validContexts": 255, "locStatus": 0, "gate_version": null}
+{"id": 336, "type": 0, "targetLOT": "16616,16615,16614,16613,16612,16611,16610,16609,16608,16607,16606,16605,16277,16276,16272,16271,16270,16269,16268,16267,16266,14173,14172,14136,12659,12658,12657,12656,49067", "targetGroup": null, "targetCount": null, "iconID": null, "localize": 1, "validContexts": 255, "locStatus": 0, "gate_version": null}
 {"id": 337, "type": 21, "targetLOT": "1946", "targetGroup": null, "targetCount": null, "iconID": 4579, "localize": 1, "validContexts": 255, "locStatus": 0, "gate_version": "njhub"}
 {"id": 338, "type": 7, "targetLOT": "1926", "targetGroup": null, "targetCount": null, "iconID": null, "localize": 0, "validContexts": 3, "locStatus": 0, "gate_version": "njhub"}
 {"id": 339, "type": 7, "targetLOT": "1918", "targetGroup": null, "targetCount": null, "iconID": null, "localize": 1, "validContexts": 3, "locStatus": 0, "gate_version": "njhub"}
@@ -335,3 +335,8 @@
 {"id": 401, "type": 22, "targetLOT": "37", "targetGroup": null, "targetCount": null, "iconID": null, "localize": 1, "validContexts": 249, "locStatus": 2, "gate_version": "levelprogression"}
 {"id": 402, "type": 7, "targetLOT": "2096", "targetGroup": null, "targetCount": null, "iconID": null, "localize": 0, "validContexts": 255, "locStatus": 0, "gate_version": null}
 {"id": 403, "type": 7, "targetLOT": "2100", "targetGroup": null, "targetCount": null, "iconID": null, "localize": 0, "validContexts": 255, "locStatus": 0, "gate_version": null}
+{"id": 404, "type": 7, "targetLOT": "894", "targetGroup": null, "targetCount": null, "iconID": null, "localize": 0, "validContexts": 255, "locStatus": 0, "gate_version": null}
+{"id": 405, "type": 7, "targetLOT": "895", "targetGroup": null, "targetCount": null, "iconID": null, "localize": 0, "validContexts": 255, "locStatus": 0, "gate_version": null}
+{"id": 406, "type": 7, "targetLOT": "897", "targetGroup": null, "targetCount": null, "iconID": null, "localize": 0, "validContexts": 255, "locStatus": 0, "gate_version": null}
+{"id": 407, "type": 7, "targetLOT": "896", "targetGroup": null, "targetCount": null, "iconID": null, "localize": 0, "validContexts": 255, "locStatus": 0, "gate_version": null}
+{"id": 408, "type": 7, "targetLOT": "2141", "targetGroup": null, "targetCount": null, "iconID": null, "localize": 0, "validContexts": 255, "locStatus": 0, "gate_version": null}

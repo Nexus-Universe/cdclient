@@ -495,3 +495,14 @@
 {"ID": 511, "High_path": "\\textures\\auramar\\minifig\\MinifigTorsos\\Torsos_ScaleMailShir5.swf", "CharacterCreateValid": 0, "male": 0, "female": 0}
 {"ID": 525, "High_path": "\\textures\\nu_content\\Torsos\\torsos_nushirt.swf", "CharacterCreateValid": 0, "male": 0, "female": 0}
 {"ID": 526, "High_path": "\\textures\\nu_content\\Torsos\\torsos_applearmor.swf", "CharacterCreateValid": 0, "male": 0, "female": 0}
+{"ID": 527, "High_path": "\\textures\\nu_content\\Torsos\\torsos_masterbuilder.swf", "CharacterCreateValid": 0, "male": 0, "female": 0}
+{"ID": 528, "High_path": "\\textures\\nu_content\\Torsos\\torsos_goldbuilder.swf", "CharacterCreateValid": 0, "male": 0, "female": 0}
+{"ID": 529, "High_path": "\\textures\\nu_content\\Torsos\\torsos_silverbuilder.swf", "CharacterCreateValid": 0, "male": 0, "female": 0}
+{"ID": 530, "High_path": "\\textures\\nu_content\\Torsos\\torsos_bronzebuilder.swf", "CharacterCreateValid": 0, "male": 0, "female": 0}
+{"ID": 531, "High_path": "\\textures\\nu_content\\Torsos\\torsos_45Club.swf", "CharacterCreateValid": 0, "male": 0, "female": 0}
+{"ID": 532, "High_path": "\\textures\\nu_content\\Torsos\\torsos_neobatlord.swf", "CharacterCreateValid": 0, "male": 0, "female": 0}
+{"ID": 533, "High_path": "\\textures\\nu_content\\Torsos\\torsos_cmf3samurai.swf", "CharacterCreateValid": 0, "male": 0, "female": 0}
+{"ID": 534, "High_path": "\\textures\\nu_content\\Torsos\\torsos_purplesilkkimono.swf", "CharacterCreateValid": 0, "male": 0, "female": 0}
+{"ID": 535, "High_path": "\\textures\\nu_content\\Torsos\\torsos_chasemccainvest.swf", "CharacterCreateValid": 0, "male": 0, "female": 0}
+{"ID": 536, "High_path": "\\textures\\nu_content\\Torsos\\torsos_cityastronautsuit.swf", "CharacterCreateValid": 0, "male": 0, "female": 0}
+{"ID": 840, "High_path": "\\textures\\newcontent\\minifig\\minifigtorsos\\turkeycostume.swf", "CharacterCreateValid": 0, "male": 0, "female": 0}

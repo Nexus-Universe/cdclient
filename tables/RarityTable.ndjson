@@ -52,3 +52,7 @@
 {"id": 96, "randmax": 1.0, "rarity": 2, "RarityTableIndex": 29}
 {"id": 97, "randmax": 0.8500000238418579, "rarity": 3, "RarityTableIndex": 30}
 {"id": 98, "randmax": 1.0, "rarity": 4, "RarityTableIndex": 30}
+{"id": 99, "randmax": 0.5, "rarity": 1, "RarityTableIndex": 31}
+{"id": 100, "randmax": 0.8, "rarity": 2, "RarityTableIndex": 31}
+{"id": 101, "randmax": 0.98, "rarity": 3, "RarityTableIndex": 31}
+{"id": 102, "randmax": 1.0, "rarity": 4, "RarityTableIndex": 31}
