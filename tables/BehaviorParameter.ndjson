@@ -220300,7 +220300,7 @@
 {"behaviorID": 61063, "parameterID": "behavior 1", "value": 61065.0}
 {"behaviorID": 61066, "parameterID": "affects_caster", "value": 1.0}
 {"behaviorID": 61066, "parameterID": "attack_speed", "value": 0.0}
-{"behaviorID": 61066, "parameterID": "run_speed", "value": 800.0}
+{"behaviorID": 61066, "parameterID": "run_speed", "value": 850.0}
 {"behaviorID": 61064, "parameterID": "behavior 1", "value": 61066.0}
 {"behaviorID": 61063, "parameterID": "behavior 2", "value": 61067.0}
 {"behaviorID": 61064, "parameterID": "behavior 2", "value": 61067.0}
@@ -229234,7 +229234,7 @@
 {"behaviorID": 63020, "parameterID": "action", "value": 63021.0}
 {"behaviorID": 63020, "parameterID": "ignore_interrupts", "value": 1.0}
 {"behaviorID": 63019, "parameterID": "behavior 1", "value": 62763.0}
-{"behaviorID": 63029, "parameterID": "imagination", "value": -4.0}
+{"behaviorID": 63029, "parameterID": "imagination", "value": -2.0}
 {"behaviorID": 63028, "parameterID": "action", "value": 63029.0}
 {"behaviorID": 63019, "parameterID": "behavior 2", "value": 63028.0}
 {"behaviorID": 63032, "parameterID": "delay", "value": 0.25}
@@ -239595,12 +239595,12 @@
 {"behaviorID": 65340, "parameterID": "behavior 1", "value": 65341.0}
 {"behaviorID": 65341, "parameterID": "originator_is_owner", "value": 1.0}
 {"behaviorID": 65341, "parameterID": "duration", "value": 1.0}
-{"behaviorID": 65342, "parameterID": "cant_attack", "value": 1.0}
+{"behaviorID": 65342, "parameterID": "cant_attack", "value": 0.0}
 {"behaviorID": 65342, "parameterID": "cant_equip", "value": 1.0}
 {"behaviorID": 65341, "parameterID": "action", "value": 65342.0}
 {"behaviorID": 65342, "parameterID": "cant_interact", "value": 1.0}
-{"behaviorID": 65342, "parameterID": "cant_move", "value": 1.0}
-{"behaviorID": 65342, "parameterID": "cant_turn", "value": 1.0}
+{"behaviorID": 65342, "parameterID": "cant_move", "value": 0.0}
+{"behaviorID": 65342, "parameterID": "cant_turn", "value": 0.0}
 {"behaviorID": 65342, "parameterID": "stun_caster", "value": 0.0}
 {"behaviorID": 65340, "parameterID": "behavior 2", "value": 65343.0}
 {"behaviorID": 65343, "parameterID": "action", "value": 65344.0}
@@ -241276,7 +241276,7 @@
 {"behaviorID": 65679, "parameterID": "action", "value": 65680.0}
 {"behaviorID": 65679, "parameterID": "ignore_interrupts", "value": 1.0}
 {"behaviorID": 65678, "parameterID": "behavior 1", "value": 65679.0}
-{"behaviorID": 65689, "parameterID": "imagination", "value": -5.0}
+{"behaviorID": 65689, "parameterID": "imagination", "value": -4.0}
 {"behaviorID": 65688, "parameterID": "action", "value": 65689.0}
 {"behaviorID": 65678, "parameterID": "behavior 2", "value": 65688.0}
 {"behaviorID": 65690, "parameterID": "relative", "value": 1.0}
@@ -259924,14 +259924,14 @@
 {"behaviorID": 69981, "parameterID": "behavior 4", "value": 69990.0}
 {"behaviorID": 69990, "parameterID": "ignore_interrupts", "value": 1.0}
 {"behaviorID": 69990, "parameterID": "num_intervals", "value": 1.0}
-{"behaviorID": 69990, "parameterID": "delay", "value": 1.0}
+{"behaviorID": 69990, "parameterID": "delay", "value": 0.5}
 {"behaviorID": 69990, "parameterID": "action", "value": 69991.0}
 {"behaviorID": 69991, "parameterID": "behavior 1", "value": 69992.0}
 {"behaviorID": 69991, "parameterID": "behavior 2", "value": 69994.0}
 {"behaviorID": 69994, "parameterID": "action", "value": 69993.0}
-{"behaviorID": 69994, "parameterID": "delay", "value": 0.1}
+{"behaviorID": 69994, "parameterID": "delay", "value": 0.6}
 {"behaviorID": 69994, "parameterID": "ignore_interrupts", "value": 1.0}
-{"behaviorID": 69994, "parameterID": "num_intervals", "value": 1.0}
+{"behaviorID": 69994, "parameterID": "num_intervals", "value": 2.0}
 {"behaviorID": 69993, "parameterID": "action", "value": 69995.0}
 {"behaviorID": 69995, "parameterID": "dont_apply_immune", "value": 1.0}
 {"behaviorID": 69995, "parameterID": "max damage", "value": 1000.0}
@@ -261274,3 +261274,729 @@
 {"behaviorID": 70276, "parameterID": "behavior 2", "value": 63028.0}
 {"behaviorID": 70276, "parameterID": "behavior 3", "value": 62780.0}
 {"behaviorID": 70276, "parameterID": "behavior 4", "value": 65462.0}
+{"behaviorID": 69024, "parameterID": "max damage", "value": 3.0}
+{"behaviorID": 69024, "parameterID": "min damage", "value": 3.0}
+{"behaviorID": 69065, "parameterID": "max damage", "value": 3.0}
+{"behaviorID": 69065, "parameterID": "min damage", "value": 3.0}
+{"behaviorID": 69083, "parameterID": "max damage", "value": 3.0}
+{"behaviorID": 69083, "parameterID": "min damage", "value": 3.0}
+{"behaviorID": 68570, "parameterID": "max damage", "value": 2.0}
+{"behaviorID": 68570, "parameterID": "min damage", "value": 2.0}
+{"behaviorID": 68663, "parameterID": "max damage", "value": 3.0}
+{"behaviorID": 68663, "parameterID": "min damage", "value": 3.0}
+{"behaviorID": 68681, "parameterID": "max damage", "value": 3.0}
+{"behaviorID": 68681, "parameterID": "min damage", "value": 3.0}
+{"behaviorID": 69981, "parameterID": "behavior 5", "value": 70277.0}
+{"behaviorID": 70277, "parameterID": "delay", "value": 0.4}
+{"behaviorID": 70277, "parameterID": "ignore_interrupts", "value": 1.0}
+{"behaviorID": 70277, "parameterID": "num_intervals", "value": 1.0}
+{"behaviorID": 70277, "parameterID": "action", "value": 70279.0}
+{"behaviorID": 70278, "parameterID": "imagination", "value": 50.0}
+{"behaviorID": 70278, "parameterID": "isEnemyFaction", "value": 0.0}
+{"behaviorID": 70278, "parameterID": "distance", "value": -1.0}
+{"behaviorID": 70279, "parameterID": "action", "value": 70278.0}
+{"behaviorID": 70280, "parameterID": "imagination", "value": 40.0}
+{"behaviorID": 70280, "parameterID": "isEnemyFaction", "value": 0.0}
+{"behaviorID": 70280, "parameterID": "distance", "value": -1.0}
+{"behaviorID": 70278, "parameterID": "action_false", "value": 70280.0}
+{"behaviorID": 70281, "parameterID": "imagination", "value": 30.0}
+{"behaviorID": 70281, "parameterID": "isEnemyFaction", "value": 0.0}
+{"behaviorID": 70281, "parameterID": "distance", "value": -1.0}
+{"behaviorID": 70280, "parameterID": "action_false", "value": 70281.0}
+{"behaviorID": 70282, "parameterID": "imagination", "value": 20.0}
+{"behaviorID": 70282, "parameterID": "isEnemyFaction", "value": 0.0}
+{"behaviorID": 70282, "parameterID": "distance", "value": -1.0}
+{"behaviorID": 70284, "parameterID": "imagination", "value": 1.0}
+{"behaviorID": 70281, "parameterID": "action_false", "value": 70282.0}
+{"behaviorID": 70286, "parameterID": "imagination", "value": 1.0}
+{"behaviorID": 70285, "parameterID": "imagination", "value": 10.0}
+{"behaviorID": 70285, "parameterID": "isEnemyFaction", "value": 0.0}
+{"behaviorID": 70285, "parameterID": "distance", "value": -1.0}
+{"behaviorID": 70282, "parameterID": "action_false", "value": 70285.0}
+{"behaviorID": 70278, "parameterID": "action_true", "value": 70287.0}
+{"behaviorID": 70287, "parameterID": "imagination", "value": -50.0}
+{"behaviorID": 70288, "parameterID": "imagination", "value": -40.0}
+{"behaviorID": 70280, "parameterID": "action_true", "value": 70288.0}
+{"behaviorID": 70285, "parameterID": "action_false", "value": 0.0}
+{"behaviorID": 70289, "parameterID": "imagination", "value": -30.0}
+{"behaviorID": 70281, "parameterID": "action_true", "value": 70289.0}
+{"behaviorID": 70290, "parameterID": "imagination", "value": -20.0}
+{"behaviorID": 70282, "parameterID": "action_true", "value": 70290.0}
+{"behaviorID": 70291, "parameterID": "imagination", "value": -10.0}
+{"behaviorID": 70285, "parameterID": "action_true", "value": 70291.0}
+{"behaviorID": 70292, "parameterID": "double_jump_action", "value": 70293.0}
+{"behaviorID": 70292, "parameterID": "falling_action", "value": 70293.0}
+{"behaviorID": 70292, "parameterID": "jetpack_action", "value": 70293.0}
+{"behaviorID": 70292, "parameterID": "jump_action", "value": 70293.0}
+{"behaviorID": 70295, "parameterID": "delay", "value": 10.0}
+{"behaviorID": 70295, "parameterID": "ignore_interrupts", "value": 1.0}
+{"behaviorID": 70295, "parameterID": "num_intervals", "value": 4.0}
+{"behaviorID": 70297, "parameterID": "action", "value": 70298.0}
+{"behaviorID": 70297, "parameterID": "use_target", "value": 0.0}
+{"behaviorID": 70296, "parameterID": "behavior 1", "value": 70297.0}
+{"behaviorID": 70300, "parameterID": "start_action", "value": 70297.0}
+{"behaviorID": 70300, "parameterID": "use_target", "value": 0.0}
+{"behaviorID": 70299, "parameterID": "action", "value": 70300.0}
+{"behaviorID": 70299, "parameterID": "ignore_interrupts", "value": 1.0}
+{"behaviorID": 70299, "parameterID": "num_intervals", "value": 1.0}
+{"behaviorID": 70299, "parameterID": "delay", "value": 1.0}
+{"behaviorID": 70296, "parameterID": "behavior 2", "value": 70299.0}
+{"behaviorID": 70295, "parameterID": "action", "value": 70296.0}
+{"behaviorID": 70294, "parameterID": "behavior 1", "value": 70295.0}
+{"behaviorID": 70294, "parameterID": "behavior 2", "value": 70296.0}
+{"behaviorID": 70302, "parameterID": "distance", "value": -1.0}
+{"behaviorID": 70302, "parameterID": "imagination", "value": 0.0}
+{"behaviorID": 70302, "parameterID": "isEnemyFaction", "value": 0.0}
+{"behaviorID": 70303, "parameterID": "dir_angle_xz", "value": -25.0}
+{"behaviorID": 70303, "parameterID": "dir_angle_y", "value": 0.0}
+{"behaviorID": 70305, "parameterID": "angle", "value": 45.0}
+{"behaviorID": 70305, "parameterID": "strength", "value": 50.0}
+{"behaviorID": 70304, "parameterID": "action", "value": 70305.0}
+{"behaviorID": 70308, "parameterID": "duration", "value": 0.25999999046325684}
+{"behaviorID": 70308, "parameterID": "forward", "value": 0.5}
+{"behaviorID": 70308, "parameterID": "left", "value": 0.0}
+{"behaviorID": 70308, "parameterID": "move_target", "value": 0.0}
+{"behaviorID": 70308, "parameterID": "relative", "value": 1.0}
+{"behaviorID": 70308, "parameterID": "yaw", "value": 0.0}
+{"behaviorID": 70308, "parameterID": "yaw_abs", "value": 0.0}
+{"behaviorID": 70307, "parameterID": "LOT_ID", "value": 70308.0}
+{"behaviorID": 70307, "parameterID": "projectile_speed", "value": 50.0}
+{"behaviorID": 70307, "parameterID": "projectile_type", "value": 2.0}
+{"behaviorID": 70306, "parameterID": "max damage", "value": 70307.0}
+{"behaviorID": 70306, "parameterID": "min damage", "value": 70307.0}
+{"behaviorID": 70304, "parameterID": "angle", "value": 70306.0}
+{"behaviorID": 70310, "parameterID": "duration", "value": 0.25999999046325684}
+{"behaviorID": 70310, "parameterID": "forward", "value": 0.5}
+{"behaviorID": 70310, "parameterID": "left", "value": 0.0}
+{"behaviorID": 70310, "parameterID": "move_target", "value": 0.0}
+{"behaviorID": 70310, "parameterID": "relative", "value": 1.0}
+{"behaviorID": 70310, "parameterID": "yaw", "value": 0.0}
+{"behaviorID": 70310, "parameterID": "yaw_abs", "value": 0.0}
+{"behaviorID": 70309, "parameterID": "max damage", "value": 70310.0}
+{"behaviorID": 70309, "parameterID": "min damage", "value": 70310.0}
+{"behaviorID": 70304, "parameterID": "max range", "value": 70309.0}
+{"behaviorID": 70304, "parameterID": "max targets", "value": 1.0}
+{"behaviorID": 70304, "parameterID": "min range", "value": 0.0}
+{"behaviorID": 70304, "parameterID": "target_enemy", "value": 1.0}
+{"behaviorID": 70303, "parameterID": "dir_force", "value": 70304.0}
+{"behaviorID": 70303, "parameterID": "max damage", "value": 2.0}
+{"behaviorID": 70303, "parameterID": "min damage", "value": 2.0}
+{"behaviorID": 70313, "parameterID": "cant_attack", "value": 1.0}
+{"behaviorID": 70313, "parameterID": "cant_equip", "value": 0.0}
+{"behaviorID": 70313, "parameterID": "cant_interact", "value": 0.0}
+{"behaviorID": 70313, "parameterID": "cant_move", "value": 1.0}
+{"behaviorID": 70313, "parameterID": "cant_turn", "value": 1.0}
+{"behaviorID": 70312, "parameterID": "action", "value": 70313.0}
+{"behaviorID": 70312, "parameterID": "duration", "value": 1.0}
+{"behaviorID": 70311, "parameterID": "behavior 1", "value": 70312.0}
+{"behaviorID": 70314, "parameterID": "angle", "value": 0.0}
+{"behaviorID": 70314, "parameterID": "strength", "value": 3.5}
+{"behaviorID": 70311, "parameterID": "behavior 2", "value": 70314.0}
+{"behaviorID": 70315, "parameterID": "interrupt_attack", "value": 1.0}
+{"behaviorID": 70315, "parameterID": "interrupt_charge", "value": 1.0}
+{"behaviorID": 70315, "parameterID": "target", "value": 1.0}
+{"behaviorID": 70311, "parameterID": "behavior 3", "value": 70315.0}
+{"behaviorID": 70303, "parameterID": "on_success", "value": 70311.0}
+{"behaviorID": 70302, "parameterID": "target_has_buff", "value": 570.0}
+{"behaviorID": 70318, "parameterID": "target_enemy", "value": 0.0}
+{"behaviorID": 70318, "parameterID": "target_friend", "value": 0.0}
+{"behaviorID": 70318, "parameterID": "target_self", "value": 1.0}
+{"behaviorID": 70318, "parameterID": "target_team", "value": 0.0}
+{"behaviorID": 70318, "parameterID": "use_target_as_caster", "value": 0.0}
+{"behaviorID": 70318, "parameterID": "use_target_position", "value": 0.0}
+{"behaviorID": 70319, "parameterID": "imagination", "value": 1.0}
+{"behaviorID": 70318, "parameterID": "radius", "value": 20.0}
+{"behaviorID": 70318, "parameterID": "max targets", "value": 20.0}
+{"behaviorID": 70323, "parameterID": "cant_attack", "value": 0.0}
+{"behaviorID": 70323, "parameterID": "cant_equip", "value": 0.0}
+{"behaviorID": 70323, "parameterID": "cant_interact", "value": 0.0}
+{"behaviorID": 70323, "parameterID": "cant_move", "value": 1.0}
+{"behaviorID": 70323, "parameterID": "cant_turn", "value": 1.0}
+{"behaviorID": 70323, "parameterID": "stun_caster", "value": 1.0}
+{"behaviorID": 70322, "parameterID": "action", "value": 70323.0}
+{"behaviorID": 70322, "parameterID": "duration", "value": 1.0}
+{"behaviorID": 70321, "parameterID": "behavior 1", "value": 70322.0}
+{"behaviorID": 70328, "parameterID": "dir_angle_xz", "value": -25.0}
+{"behaviorID": 70328, "parameterID": "dir_angle_y", "value": 0.0}
+{"behaviorID": 70328, "parameterID": "dir_force", "value": 70304.0}
+{"behaviorID": 70331, "parameterID": "cant_attack", "value": 1.0}
+{"behaviorID": 70331, "parameterID": "cant_equip", "value": 0.0}
+{"behaviorID": 70331, "parameterID": "cant_interact", "value": 0.0}
+{"behaviorID": 70331, "parameterID": "cant_move", "value": 1.0}
+{"behaviorID": 70331, "parameterID": "cant_turn", "value": 1.0}
+{"behaviorID": 70330, "parameterID": "action", "value": 70331.0}
+{"behaviorID": 70330, "parameterID": "duration", "value": 1.0}
+{"behaviorID": 70329, "parameterID": "behavior 1", "value": 70330.0}
+{"behaviorID": 70332, "parameterID": "angle", "value": 0.0}
+{"behaviorID": 70332, "parameterID": "strength", "value": 2.5}
+{"behaviorID": 70329, "parameterID": "behavior 2", "value": 70332.0}
+{"behaviorID": 70329, "parameterID": "behavior 3", "value": 70315.0}
+{"behaviorID": 70328, "parameterID": "on_success", "value": 70329.0}
+{"behaviorID": 70327, "parameterID": "action", "value": 70328.0}
+{"behaviorID": 70327, "parameterID": "angle", "value": 70306.0}
+{"behaviorID": 70333, "parameterID": "angle", "value": 0.0}
+{"behaviorID": 70333, "parameterID": "caster", "value": 1.0}
+{"behaviorID": 70333, "parameterID": "relative", "value": 1.0}
+{"behaviorID": 70333, "parameterID": "strength", "value": 2.0}
+{"behaviorID": 70327, "parameterID": "blocked action", "value": 70333.0}
+{"behaviorID": 70327, "parameterID": "check_env", "value": 1.0}
+{"behaviorID": 70327, "parameterID": "max range", "value": 6.0}
+{"behaviorID": 70327, "parameterID": "max targets", "value": 1.0}
+{"behaviorID": 70327, "parameterID": "min range", "value": 0.0}
+{"behaviorID": 70327, "parameterID": "target_enemy", "value": 1.0}
+{"behaviorID": 70326, "parameterID": "action", "value": 70327.0}
+{"behaviorID": 70326, "parameterID": "delay", "value": 0.25}
+{"behaviorID": 70325, "parameterID": "behavior 1", "value": 70326.0}
+{"behaviorID": 70334, "parameterID": "duration", "value": 0.0}
+{"behaviorID": 70334, "parameterID": "to_target", "value": 1.0}
+{"behaviorID": 70325, "parameterID": "behavior 2", "value": 70334.0}
+{"behaviorID": 70335, "parameterID": "duration", "value": 0.25999999046325684}
+{"behaviorID": 70335, "parameterID": "forward", "value": 0.5}
+{"behaviorID": 70335, "parameterID": "left", "value": 0.0}
+{"behaviorID": 70335, "parameterID": "move_target", "value": 0.0}
+{"behaviorID": 70335, "parameterID": "relative", "value": 1.0}
+{"behaviorID": 70335, "parameterID": "yaw", "value": 0.0}
+{"behaviorID": 70335, "parameterID": "yaw_abs", "value": 0.0}
+{"behaviorID": 70325, "parameterID": "behavior 3", "value": 70335.0}
+{"behaviorID": 70324, "parameterID": "action", "value": 70325.0}
+{"behaviorID": 70324, "parameterID": "angle", "value": 70306.0}
+{"behaviorID": 70336, "parameterID": "cant_attack", "value": 1.0}
+{"behaviorID": 70336, "parameterID": "cant_equip", "value": 1.0}
+{"behaviorID": 70336, "parameterID": "cant_interact", "value": 1.0}
+{"behaviorID": 70336, "parameterID": "cant_jump", "value": 1.0}
+{"behaviorID": 70336, "parameterID": "cant_move", "value": 1.0}
+{"behaviorID": 70336, "parameterID": "cant_turn", "value": 1.0}
+{"behaviorID": 70336, "parameterID": "cant_use_item", "value": 1.0}
+{"behaviorID": 70336, "parameterID": "ignore_immunity", "value": 0.0}
+{"behaviorID": 70336, "parameterID": "stun_caster", "value": 0.0}
+{"behaviorID": 70324, "parameterID": "max range", "value": 70336.0}
+{"behaviorID": 70324, "parameterID": "max targets", "value": 1.0}
+{"behaviorID": 70324, "parameterID": "min range", "value": 0.0}
+{"behaviorID": 70337, "parameterID": "action", "value": 70325.0}
+{"behaviorID": 70341, "parameterID": "dir_angle_xz", "value": -25.0}
+{"behaviorID": 70341, "parameterID": "dir_angle_y", "value": 0.0}
+{"behaviorID": 70341, "parameterID": "dir_force", "value": 70304.0}
+{"behaviorID": 70340, "parameterID": "behavior 1", "value": 70341.0}
+{"behaviorID": 70342, "parameterID": "angle", "value": 0.0}
+{"behaviorID": 70342, "parameterID": "strength", "value": 3.5}
+{"behaviorID": 70340, "parameterID": "behavior 2", "value": 70342.0}
+{"behaviorID": 70344, "parameterID": "cant_attack", "value": 1.0}
+{"behaviorID": 70344, "parameterID": "cant_equip", "value": 0.0}
+{"behaviorID": 70344, "parameterID": "cant_interact", "value": 0.0}
+{"behaviorID": 70344, "parameterID": "cant_move", "value": 1.0}
+{"behaviorID": 70344, "parameterID": "cant_turn", "value": 1.0}
+{"behaviorID": 70343, "parameterID": "action", "value": 70344.0}
+{"behaviorID": 70343, "parameterID": "duration", "value": 0.75}
+{"behaviorID": 70340, "parameterID": "behavior 3", "value": 70343.0}
+{"behaviorID": 70339, "parameterID": "action", "value": 70340.0}
+{"behaviorID": 70339, "parameterID": "angle", "value": 70306.0}
+{"behaviorID": 70339, "parameterID": "max range", "value": 6.0}
+{"behaviorID": 70339, "parameterID": "max targets", "value": 1.0}
+{"behaviorID": 70339, "parameterID": "min range", "value": 0.0}
+{"behaviorID": 70339, "parameterID": "target_enemy", "value": 1.0}
+{"behaviorID": 70338, "parameterID": "action", "value": 70339.0}
+{"behaviorID": 70338, "parameterID": "delay", "value": 0.25}
+{"behaviorID": 70337, "parameterID": "angle", "value": 70338.0}
+{"behaviorID": 70337, "parameterID": "max range", "value": 70336.0}
+{"behaviorID": 70337, "parameterID": "max targets", "value": 1.0}
+{"behaviorID": 70337, "parameterID": "min range", "value": 0.0}
+{"behaviorID": 70345, "parameterID": "behavior 1", "value": 70335.0}
+{"behaviorID": 70345, "parameterID": "behavior 2", "value": 70326.0}
+{"behaviorID": 70337, "parameterID": "miss action", "value": 70345.0}
+{"behaviorID": 70337, "parameterID": "target_enemy", "value": 1.0}
+{"behaviorID": 70324, "parameterID": "miss action", "value": 70337.0}
+{"behaviorID": 70324, "parameterID": "target_enemy", "value": 1.0}
+{"behaviorID": 70321, "parameterID": "behavior 2", "value": 70324.0}
+{"behaviorID": 70353, "parameterID": "affects_caster", "value": 1.0}
+{"behaviorID": 70353, "parameterID": "attack_speed", "value": 0.0}
+{"behaviorID": 70359, "parameterID": "cant_attack", "value": 0.0}
+{"behaviorID": 70359, "parameterID": "cant_equip", "value": 0.0}
+{"behaviorID": 70359, "parameterID": "cant_interact", "value": 0.0}
+{"behaviorID": 70359, "parameterID": "cant_move", "value": 1.0}
+{"behaviorID": 70359, "parameterID": "cant_turn", "value": 1.0}
+{"behaviorID": 70359, "parameterID": "stun_caster", "value": 1.0}
+{"behaviorID": 70358, "parameterID": "action", "value": 70359.0}
+{"behaviorID": 70358, "parameterID": "duration", "value": 1.0}
+{"behaviorID": 70357, "parameterID": "behavior 1", "value": 70358.0}
+{"behaviorID": 70364, "parameterID": "dir_angle_xz", "value": -25.0}
+{"behaviorID": 70364, "parameterID": "dir_angle_y", "value": 0.0}
+{"behaviorID": 70364, "parameterID": "dir_force", "value": 70304.0}
+{"behaviorID": 70367, "parameterID": "cant_attack", "value": 1.0}
+{"behaviorID": 70367, "parameterID": "cant_equip", "value": 0.0}
+{"behaviorID": 70367, "parameterID": "cant_interact", "value": 0.0}
+{"behaviorID": 70367, "parameterID": "cant_move", "value": 1.0}
+{"behaviorID": 70367, "parameterID": "cant_turn", "value": 1.0}
+{"behaviorID": 70366, "parameterID": "action", "value": 70367.0}
+{"behaviorID": 70366, "parameterID": "duration", "value": 1.0}
+{"behaviorID": 70365, "parameterID": "behavior 1", "value": 70366.0}
+{"behaviorID": 70368, "parameterID": "angle", "value": 0.0}
+{"behaviorID": 70368, "parameterID": "strength", "value": 2.5}
+{"behaviorID": 70365, "parameterID": "behavior 2", "value": 70368.0}
+{"behaviorID": 70365, "parameterID": "behavior 3", "value": 70315.0}
+{"behaviorID": 70364, "parameterID": "on_success", "value": 70365.0}
+{"behaviorID": 70363, "parameterID": "action", "value": 70364.0}
+{"behaviorID": 70363, "parameterID": "angle", "value": 70306.0}
+{"behaviorID": 70363, "parameterID": "blocked action", "value": 70333.0}
+{"behaviorID": 70363, "parameterID": "check_env", "value": 1.0}
+{"behaviorID": 70363, "parameterID": "max range", "value": 6.0}
+{"behaviorID": 70363, "parameterID": "max targets", "value": 1.0}
+{"behaviorID": 70363, "parameterID": "min range", "value": 0.0}
+{"behaviorID": 70363, "parameterID": "target_enemy", "value": 1.0}
+{"behaviorID": 70362, "parameterID": "action", "value": 70363.0}
+{"behaviorID": 70362, "parameterID": "delay", "value": 0.25}
+{"behaviorID": 70361, "parameterID": "behavior 1", "value": 70362.0}
+{"behaviorID": 70369, "parameterID": "duration", "value": 0.0}
+{"behaviorID": 70369, "parameterID": "to_target", "value": 1.0}
+{"behaviorID": 70361, "parameterID": "behavior 2", "value": 70369.0}
+{"behaviorID": 70370, "parameterID": "duration", "value": 0.25999999046325684}
+{"behaviorID": 70370, "parameterID": "forward", "value": 0.5}
+{"behaviorID": 70370, "parameterID": "left", "value": 0.0}
+{"behaviorID": 70370, "parameterID": "move_target", "value": 0.0}
+{"behaviorID": 70370, "parameterID": "relative", "value": 1.0}
+{"behaviorID": 70370, "parameterID": "yaw", "value": 0.0}
+{"behaviorID": 70370, "parameterID": "yaw_abs", "value": 0.0}
+{"behaviorID": 70361, "parameterID": "behavior 3", "value": 70370.0}
+{"behaviorID": 70360, "parameterID": "action", "value": 70361.0}
+{"behaviorID": 70360, "parameterID": "angle", "value": 70306.0}
+{"behaviorID": 70360, "parameterID": "max range", "value": 70336.0}
+{"behaviorID": 70360, "parameterID": "max targets", "value": 1.0}
+{"behaviorID": 70360, "parameterID": "min range", "value": 0.0}
+{"behaviorID": 70371, "parameterID": "action", "value": 70361.0}
+{"behaviorID": 70371, "parameterID": "angle", "value": 70338.0}
+{"behaviorID": 70371, "parameterID": "max range", "value": 70336.0}
+{"behaviorID": 70371, "parameterID": "max targets", "value": 1.0}
+{"behaviorID": 70371, "parameterID": "min range", "value": 0.0}
+{"behaviorID": 70372, "parameterID": "behavior 1", "value": 70370.0}
+{"behaviorID": 70372, "parameterID": "behavior 2", "value": 70362.0}
+{"behaviorID": 70371, "parameterID": "miss action", "value": 70372.0}
+{"behaviorID": 70371, "parameterID": "target_enemy", "value": 1.0}
+{"behaviorID": 70360, "parameterID": "miss action", "value": 70371.0}
+{"behaviorID": 70360, "parameterID": "target_enemy", "value": 1.0}
+{"behaviorID": 70357, "parameterID": "behavior 2", "value": 70360.0}
+{"behaviorID": 70357, "parameterID": "behavior 3", "value": 70350.0}
+{"behaviorID": 70373, "parameterID": "add", "value": 0.0}
+{"behaviorID": 70373, "parameterID": "amount", "value": 0.30000001192092896}
+{"behaviorID": 70357, "parameterID": "behavior 4", "value": 70373.0}
+{"behaviorID": 70374, "parameterID": "chain_action", "value": 70347.0}
+{"behaviorID": 70374, "parameterID": "new_delay", "value": 1.0}
+{"behaviorID": 70357, "parameterID": "behavior 5", "value": 70374.0}
+{"behaviorID": 70356, "parameterID": "behavior 1", "value": 70357.0}
+{"behaviorID": 70377, "parameterID": "cant_attack", "value": 1.0}
+{"behaviorID": 70377, "parameterID": "cant_equip", "value": 1.0}
+{"behaviorID": 70377, "parameterID": "cant_interact", "value": 1.0}
+{"behaviorID": 70377, "parameterID": "cant_move", "value": 1.0}
+{"behaviorID": 70377, "parameterID": "cant_turn", "value": 1.0}
+{"behaviorID": 70377, "parameterID": "stun_caster", "value": 1.0}
+{"behaviorID": 70376, "parameterID": "action", "value": 70377.0}
+{"behaviorID": 70376, "parameterID": "duration", "value": 1.0}
+{"behaviorID": 70375, "parameterID": "behavior 1", "value": 70376.0}
+{"behaviorID": 70381, "parameterID": "action", "value": 70303.0}
+{"behaviorID": 70381, "parameterID": "angle", "value": 70306.0}
+{"behaviorID": 70381, "parameterID": "blocked action", "value": 70333.0}
+{"behaviorID": 70381, "parameterID": "check_env", "value": 1.0}
+{"behaviorID": 70381, "parameterID": "max range", "value": 6.0}
+{"behaviorID": 70381, "parameterID": "max targets", "value": 1.0}
+{"behaviorID": 70381, "parameterID": "min range", "value": 0.0}
+{"behaviorID": 70381, "parameterID": "target_enemy", "value": 1.0}
+{"behaviorID": 70380, "parameterID": "action", "value": 70381.0}
+{"behaviorID": 70380, "parameterID": "delay", "value": 0.25}
+{"behaviorID": 70379, "parameterID": "behavior 1", "value": 70380.0}
+{"behaviorID": 70382, "parameterID": "duration", "value": 0.0}
+{"behaviorID": 70382, "parameterID": "to_target", "value": 1.0}
+{"behaviorID": 70379, "parameterID": "behavior 2", "value": 70382.0}
+{"behaviorID": 70384, "parameterID": "duration", "value": 0.5}
+{"behaviorID": 70384, "parameterID": "forward", "value": 0.5}
+{"behaviorID": 70384, "parameterID": "left", "value": 0.0}
+{"behaviorID": 70384, "parameterID": "move_target", "value": 0.0}
+{"behaviorID": 70384, "parameterID": "relative", "value": 1.0}
+{"behaviorID": 70384, "parameterID": "yaw", "value": 0.0}
+{"behaviorID": 70384, "parameterID": "yaw_abs", "value": 0.0}
+{"behaviorID": 70383, "parameterID": "behavior 1", "value": 70384.0}
+{"behaviorID": 70383, "parameterID": "behavior 2", "value": 70380.0}
+{"behaviorID": 70379, "parameterID": "behavior 3", "value": 70383.0}
+{"behaviorID": 70378, "parameterID": "action", "value": 70379.0}
+{"behaviorID": 70378, "parameterID": "angle", "value": 70306.0}
+{"behaviorID": 70378, "parameterID": "max range", "value": 6.0}
+{"behaviorID": 70378, "parameterID": "max targets", "value": 1.0}
+{"behaviorID": 70378, "parameterID": "min range", "value": 0.0}
+{"behaviorID": 70385, "parameterID": "action", "value": 70379.0}
+{"behaviorID": 70385, "parameterID": "angle", "value": 70338.0}
+{"behaviorID": 70385, "parameterID": "max range", "value": 6.0}
+{"behaviorID": 70385, "parameterID": "max targets", "value": 1.0}
+{"behaviorID": 70385, "parameterID": "min range", "value": 0.0}
+{"behaviorID": 70385, "parameterID": "miss action", "value": 70383.0}
+{"behaviorID": 70385, "parameterID": "target_enemy", "value": 1.0}
+{"behaviorID": 70378, "parameterID": "miss action", "value": 70385.0}
+{"behaviorID": 70378, "parameterID": "target_enemy", "value": 1.0}
+{"behaviorID": 70375, "parameterID": "behavior 2", "value": 70378.0}
+{"behaviorID": 70386, "parameterID": "add", "value": 0.0}
+{"behaviorID": 70386, "parameterID": "amount", "value": 1.0}
+{"behaviorID": 70375, "parameterID": "behavior 3", "value": 70386.0}
+{"behaviorID": 70375, "parameterID": "behavior 4", "value": 70346.0}
+{"behaviorID": 70356, "parameterID": "behavior 2", "value": 70375.0}
+{"behaviorID": 70356, "parameterID": "charge_time", "value": 1.0}
+{"behaviorID": 70356, "parameterID": "value 1", "value": 0.5}
+{"behaviorID": 70356, "parameterID": "value 2", "value": 2.0}
+{"behaviorID": 70355, "parameterID": "behavior 1", "value": 70356.0}
+{"behaviorID": 70355, "parameterID": "behavior 2", "value": 70350.0}
+{"behaviorID": 70355, "parameterID": "behavior 3", "value": 70373.0}
+{"behaviorID": 70355, "parameterID": "behavior 4", "value": 70374.0}
+{"behaviorID": 70354, "parameterID": "action", "value": 70355.0}
+{"behaviorID": 70354, "parameterID": "max_duration", "value": 0.0}
+{"behaviorID": 70353, "parameterID": "run_speed", "value": 70354.0}
+{"behaviorID": 70352, "parameterID": "behavior 1", "value": 70353.0}
+{"behaviorID": 70387, "parameterID": "cant_attack", "value": 1.0}
+{"behaviorID": 70387, "parameterID": "cant_equip", "value": 1.0}
+{"behaviorID": 70387, "parameterID": "cant_interact", "value": 1.0}
+{"behaviorID": 70387, "parameterID": "cant_move", "value": 0.0}
+{"behaviorID": 70387, "parameterID": "cant_turn", "value": 0.0}
+{"behaviorID": 70387, "parameterID": "stun_caster", "value": 1.0}
+{"behaviorID": 70352, "parameterID": "behavior 2", "value": 70387.0}
+{"behaviorID": 70351, "parameterID": "action", "value": 70352.0}
+{"behaviorID": 70350, "parameterID": "start_action", "value": 70351.0}
+{"behaviorID": 70349, "parameterID": "behavior 1", "value": 70350.0}
+{"behaviorID": 70390, "parameterID": "cant_attack", "value": 0.0}
+{"behaviorID": 70390, "parameterID": "cant_equip", "value": 0.0}
+{"behaviorID": 70390, "parameterID": "cant_interact", "value": 0.0}
+{"behaviorID": 70390, "parameterID": "cant_move", "value": 1.0}
+{"behaviorID": 70390, "parameterID": "cant_turn", "value": 1.0}
+{"behaviorID": 70390, "parameterID": "stun_caster", "value": 1.0}
+{"behaviorID": 70389, "parameterID": "action", "value": 70390.0}
+{"behaviorID": 70389, "parameterID": "duration", "value": 1.0}
+{"behaviorID": 70388, "parameterID": "behavior 1", "value": 70389.0}
+{"behaviorID": 70395, "parameterID": "dir_angle_xz", "value": -25.0}
+{"behaviorID": 70395, "parameterID": "dir_angle_y", "value": 0.0}
+{"behaviorID": 70395, "parameterID": "dir_force", "value": 70304.0}
+{"behaviorID": 70398, "parameterID": "cant_attack", "value": 1.0}
+{"behaviorID": 70398, "parameterID": "cant_equip", "value": 0.0}
+{"behaviorID": 70398, "parameterID": "cant_interact", "value": 0.0}
+{"behaviorID": 70398, "parameterID": "cant_move", "value": 1.0}
+{"behaviorID": 70398, "parameterID": "cant_turn", "value": 1.0}
+{"behaviorID": 70397, "parameterID": "action", "value": 70398.0}
+{"behaviorID": 70397, "parameterID": "duration", "value": 1.0}
+{"behaviorID": 70396, "parameterID": "behavior 1", "value": 70397.0}
+{"behaviorID": 70399, "parameterID": "angle", "value": 0.0}
+{"behaviorID": 70399, "parameterID": "strength", "value": 2.5}
+{"behaviorID": 70396, "parameterID": "behavior 2", "value": 70399.0}
+{"behaviorID": 70396, "parameterID": "behavior 3", "value": 70315.0}
+{"behaviorID": 70395, "parameterID": "on_success", "value": 70396.0}
+{"behaviorID": 70394, "parameterID": "action", "value": 70395.0}
+{"behaviorID": 70394, "parameterID": "angle", "value": 70306.0}
+{"behaviorID": 70394, "parameterID": "blocked action", "value": 70333.0}
+{"behaviorID": 70394, "parameterID": "check_env", "value": 1.0}
+{"behaviorID": 70394, "parameterID": "max range", "value": 6.0}
+{"behaviorID": 70394, "parameterID": "max targets", "value": 1.0}
+{"behaviorID": 70394, "parameterID": "min range", "value": 0.0}
+{"behaviorID": 70394, "parameterID": "target_enemy", "value": 1.0}
+{"behaviorID": 70393, "parameterID": "action", "value": 70394.0}
+{"behaviorID": 70393, "parameterID": "delay", "value": 0.25}
+{"behaviorID": 70392, "parameterID": "behavior 1", "value": 70393.0}
+{"behaviorID": 70400, "parameterID": "duration", "value": 0.0}
+{"behaviorID": 70400, "parameterID": "to_target", "value": 1.0}
+{"behaviorID": 70392, "parameterID": "behavior 2", "value": 70400.0}
+{"behaviorID": 70401, "parameterID": "duration", "value": 0.25999999046325684}
+{"behaviorID": 70401, "parameterID": "forward", "value": 0.5}
+{"behaviorID": 70401, "parameterID": "left", "value": 0.0}
+{"behaviorID": 70401, "parameterID": "move_target", "value": 0.0}
+{"behaviorID": 70401, "parameterID": "relative", "value": 1.0}
+{"behaviorID": 70401, "parameterID": "yaw", "value": 0.0}
+{"behaviorID": 70401, "parameterID": "yaw_abs", "value": 0.0}
+{"behaviorID": 70392, "parameterID": "behavior 3", "value": 70401.0}
+{"behaviorID": 70391, "parameterID": "action", "value": 70392.0}
+{"behaviorID": 70391, "parameterID": "angle", "value": 70306.0}
+{"behaviorID": 70391, "parameterID": "max range", "value": 70336.0}
+{"behaviorID": 70391, "parameterID": "max targets", "value": 1.0}
+{"behaviorID": 70391, "parameterID": "min range", "value": 0.0}
+{"behaviorID": 70402, "parameterID": "action", "value": 70392.0}
+{"behaviorID": 70402, "parameterID": "angle", "value": 70338.0}
+{"behaviorID": 70402, "parameterID": "max range", "value": 70336.0}
+{"behaviorID": 70402, "parameterID": "max targets", "value": 1.0}
+{"behaviorID": 70402, "parameterID": "min range", "value": 0.0}
+{"behaviorID": 70403, "parameterID": "behavior 1", "value": 70401.0}
+{"behaviorID": 70403, "parameterID": "behavior 2", "value": 70393.0}
+{"behaviorID": 70402, "parameterID": "miss action", "value": 70403.0}
+{"behaviorID": 70402, "parameterID": "target_enemy", "value": 1.0}
+{"behaviorID": 70391, "parameterID": "miss action", "value": 70402.0}
+{"behaviorID": 70391, "parameterID": "target_enemy", "value": 1.0}
+{"behaviorID": 70388, "parameterID": "behavior 2", "value": 70391.0}
+{"behaviorID": 70404, "parameterID": "add", "value": 0.0}
+{"behaviorID": 70404, "parameterID": "amount", "value": 0.30000001192092896}
+{"behaviorID": 70388, "parameterID": "behavior 3", "value": 70404.0}
+{"behaviorID": 70405, "parameterID": "chain_action", "value": 70347.0}
+{"behaviorID": 70405, "parameterID": "new_delay", "value": 1.0}
+{"behaviorID": 70388, "parameterID": "behavior 4", "value": 70405.0}
+{"behaviorID": 70349, "parameterID": "behavior 2", "value": 70388.0}
+{"behaviorID": 70348, "parameterID": "action_false", "value": 70349.0}
+{"behaviorID": 70408, "parameterID": "behavior 1", "value": 70388.0}
+{"behaviorID": 70411, "parameterID": "cant_attack", "value": 1.0}
+{"behaviorID": 70411, "parameterID": "cant_equip", "value": 1.0}
+{"behaviorID": 70411, "parameterID": "cant_interact", "value": 1.0}
+{"behaviorID": 70411, "parameterID": "cant_move", "value": 1.0}
+{"behaviorID": 70411, "parameterID": "cant_turn", "value": 1.0}
+{"behaviorID": 70411, "parameterID": "stun_caster", "value": 1.0}
+{"behaviorID": 70410, "parameterID": "action", "value": 70411.0}
+{"behaviorID": 70410, "parameterID": "duration", "value": 1.2999999523162842}
+{"behaviorID": 70409, "parameterID": "behavior 1", "value": 70410.0}
+{"behaviorID": 70416, "parameterID": "dir_angle_xz", "value": -25.0}
+{"behaviorID": 70416, "parameterID": "dir_angle_y", "value": 0.0}
+{"behaviorID": 70416, "parameterID": "dir_force", "value": 70319.0}
+{"behaviorID": 70416, "parameterID": "max damage", "value": 1.0}
+{"behaviorID": 70416, "parameterID": "min damage", "value": 1.0}
+{"behaviorID": 70419, "parameterID": "cant_attack", "value": 1.0}
+{"behaviorID": 70419, "parameterID": "cant_equip", "value": 0.0}
+{"behaviorID": 70419, "parameterID": "cant_interact", "value": 0.0}
+{"behaviorID": 70419, "parameterID": "cant_move", "value": 1.0}
+{"behaviorID": 70419, "parameterID": "cant_turn", "value": 1.0}
+{"behaviorID": 70418, "parameterID": "action", "value": 70419.0}
+{"behaviorID": 70418, "parameterID": "duration", "value": 1.0}
+{"behaviorID": 70417, "parameterID": "behavior 1", "value": 70418.0}
+{"behaviorID": 70420, "parameterID": "angle", "value": 25.0}
+{"behaviorID": 70420, "parameterID": "strength", "value": 45.0}
+{"behaviorID": 70417, "parameterID": "behavior 2", "value": 70420.0}
+{"behaviorID": 70417, "parameterID": "behavior 3", "value": 70315.0}
+{"behaviorID": 70416, "parameterID": "on_success", "value": 70417.0}
+{"behaviorID": 70415, "parameterID": "action", "value": 70416.0}
+{"behaviorID": 70415, "parameterID": "angle", "value": 70306.0}
+{"behaviorID": 70415, "parameterID": "blocked action", "value": 70333.0}
+{"behaviorID": 70415, "parameterID": "check_env", "value": 1.0}
+{"behaviorID": 70415, "parameterID": "max range", "value": 6.0}
+{"behaviorID": 70415, "parameterID": "max targets", "value": 1.0}
+{"behaviorID": 70415, "parameterID": "min range", "value": 0.0}
+{"behaviorID": 70415, "parameterID": "target_enemy", "value": 1.0}
+{"behaviorID": 70414, "parameterID": "action", "value": 70415.0}
+{"behaviorID": 70414, "parameterID": "delay", "value": 0.25}
+{"behaviorID": 70413, "parameterID": "behavior 1", "value": 70414.0}
+{"behaviorID": 70421, "parameterID": "duration", "value": 0.0}
+{"behaviorID": 70421, "parameterID": "to_target", "value": 1.0}
+{"behaviorID": 70413, "parameterID": "behavior 2", "value": 70421.0}
+{"behaviorID": 70412, "parameterID": "action", "value": 70413.0}
+{"behaviorID": 70412, "parameterID": "angle", "value": 70306.0}
+{"behaviorID": 70412, "parameterID": "max range", "value": 70336.0}
+{"behaviorID": 70412, "parameterID": "max targets", "value": 1.0}
+{"behaviorID": 70412, "parameterID": "min range", "value": 0.0}
+{"behaviorID": 70422, "parameterID": "action", "value": 70413.0}
+{"behaviorID": 70422, "parameterID": "angle", "value": 70338.0}
+{"behaviorID": 70422, "parameterID": "max range", "value": 70336.0}
+{"behaviorID": 70422, "parameterID": "max targets", "value": 1.0}
+{"behaviorID": 70422, "parameterID": "min range", "value": 0.0}
+{"behaviorID": 70423, "parameterID": "behavior 1", "value": 70414.0}
+{"behaviorID": 70422, "parameterID": "miss action", "value": 70423.0}
+{"behaviorID": 70422, "parameterID": "target_enemy", "value": 1.0}
+{"behaviorID": 70412, "parameterID": "miss action", "value": 70422.0}
+{"behaviorID": 70412, "parameterID": "target_enemy", "value": 1.0}
+{"behaviorID": 70409, "parameterID": "behavior 2", "value": 70412.0}
+{"behaviorID": 70409, "parameterID": "behavior 3", "value": 70386.0}
+{"behaviorID": 70409, "parameterID": "behavior 4", "value": 70346.0}
+{"behaviorID": 70425, "parameterID": "imagination", "value": -1.0}
+{"behaviorID": 70424, "parameterID": "action", "value": 70425.0}
+{"behaviorID": 70409, "parameterID": "behavior 5", "value": 70424.0}
+{"behaviorID": 70408, "parameterID": "behavior 2", "value": 70409.0}
+{"behaviorID": 70408, "parameterID": "charge_time", "value": 1.0}
+{"behaviorID": 70408, "parameterID": "value 1", "value": 0.5}
+{"behaviorID": 70408, "parameterID": "value 2", "value": 2.0}
+{"behaviorID": 70407, "parameterID": "behavior 1", "value": 70408.0}
+{"behaviorID": 70407, "parameterID": "behavior 2", "value": 70350.0}
+{"behaviorID": 70406, "parameterID": "action", "value": 70407.0}
+{"behaviorID": 70406, "parameterID": "max_duration", "value": 0.0}
+{"behaviorID": 70348, "parameterID": "action_true", "value": 70406.0}
+{"behaviorID": 70348, "parameterID": "imagination", "value": 1.0}
+{"behaviorID": 70347, "parameterID": "behavior 1", "value": 70348.0}
+{"behaviorID": 70347, "parameterID": "behavior 2", "value": 70357.0}
+{"behaviorID": 70347, "parameterID": "behavior 3", "value": 70321.0}
+{"behaviorID": 70347, "parameterID": "chain_delay", "value": 1.0}
+{"behaviorID": 70346, "parameterID": "chain_action", "value": 70347.0}
+{"behaviorID": 70346, "parameterID": "new_delay", "value": 1.0}
+{"behaviorID": 70321, "parameterID": "behavior 3", "value": 70346.0}
+{"behaviorID": 70321, "parameterID": "behavior 4", "value": 70386.0}
+{"behaviorID": 70321, "parameterID": "behavior 5", "value": 70350.0}
+{"behaviorID": 70430, "parameterID": "health", "value": 1.0}
+{"behaviorID": 70426, "parameterID": "behavior 1", "value": 70435.0}
+{"behaviorID": 70426, "parameterID": "behavior 2", "value": 70449.0}
+{"behaviorID": 70435, "parameterID": "cancel_on_death", "value": 1.0}
+{"behaviorID": 70435, "parameterID": "cancel_on_damaged", "value": 0.0}
+{"behaviorID": 70435, "parameterID": "cancel_on_logout", "value": 1.0}
+{"behaviorID": 70435, "parameterID": "cancel_on_remove_buff", "value": 0.0}
+{"behaviorID": 70435, "parameterID": "cancel_on_ui", "value": 0.0}
+{"behaviorID": 70435, "parameterID": "cancel_on_unequip", "value": 0.0}
+{"behaviorID": 70435, "parameterID": "target_caster", "value": 0.0}
+{"behaviorID": 70435, "parameterID": "duration_secs", "value": 9.8}
+{"behaviorID": 70435, "parameterID": "buff_id", "value": 585.0}
+{"behaviorID": 70435, "parameterID": "add_immunity", "value": 0.0}
+{"behaviorID": 70435, "parameterID": "apply_on_teammates", "value": 1.0}
+{"behaviorID": 70435, "parameterID": "cancel_on_zone", "value": 1.0}
+{"behaviorID": 70318, "parameterID": "action", "value": 70426.0}
+{"behaviorID": 70317, "parameterID": "action", "value": 70318.0}
+{"behaviorID": 70317, "parameterID": "num_intervals", "value": 4.0}
+{"behaviorID": 70317, "parameterID": "ignore_interrupts", "value": 1.0}
+{"behaviorID": 70317, "parameterID": "delay", "value": 10.0}
+{"behaviorID": 70316, "parameterID": "behavior 1", "value": 70317.0}
+{"behaviorID": 70316, "parameterID": "behavior 2", "value": 70318.0}
+{"behaviorID": 70302, "parameterID": "action_false", "value": 70316.0}
+{"behaviorID": 70440, "parameterID": "behavior 1", "value": 70435.0}
+{"behaviorID": 70440, "parameterID": "behavior 2", "value": 70449.0}
+{"behaviorID": 70448, "parameterID": "dir_angle_xz", "value": 0.0}
+{"behaviorID": 70448, "parameterID": "dir_angle_y", "value": 0.0}
+{"behaviorID": 70448, "parameterID": "dir_force", "value": 70336.0}
+{"behaviorID": 70448, "parameterID": "max damage", "value": 1.0}
+{"behaviorID": 70448, "parameterID": "min damage", "value": 1.0}
+{"behaviorID": 70438, "parameterID": "action", "value": 70440.0}
+{"behaviorID": 70438, "parameterID": "max targets", "value": 20.0}
+{"behaviorID": 70438, "parameterID": "radius", "value": 20.0}
+{"behaviorID": 70438, "parameterID": "target_enemy", "value": 0.0}
+{"behaviorID": 70438, "parameterID": "target_friend", "value": 0.0}
+{"behaviorID": 70438, "parameterID": "target_self", "value": 1.0}
+{"behaviorID": 70438, "parameterID": "target_team", "value": 1.0}
+{"behaviorID": 70438, "parameterID": "use_target_as_caster", "value": 0.0}
+{"behaviorID": 70438, "parameterID": "use_target_position", "value": 0.0}
+{"behaviorID": 70437, "parameterID": "action", "value": 70438.0}
+{"behaviorID": 70437, "parameterID": "num_intervals", "value": 4.0}
+{"behaviorID": 70437, "parameterID": "ignore_interrupts", "value": 1.0}
+{"behaviorID": 70437, "parameterID": "delay", "value": 10.0}
+{"behaviorID": 70436, "parameterID": "behavior 1", "value": 70437.0}
+{"behaviorID": 70436, "parameterID": "behavior 2", "value": 70438.0}
+{"behaviorID": 70302, "parameterID": "action_true", "value": 70436.0}
+{"behaviorID": 70301, "parameterID": "action", "value": 70302.0}
+{"behaviorID": 70294, "parameterID": "behavior 3", "value": 70301.0}
+{"behaviorID": 70292, "parameterID": "ground_action", "value": 70294.0}
+{"behaviorID": 70449, "parameterID": "armor", "value": 8.0}
+{"behaviorID": 70426, "parameterID": "behavior 3", "value": 70450.0}
+{"behaviorID": 70440, "parameterID": "behavior 3", "value": 70450.0}
+{"behaviorID": 70451, "parameterID": "double_jump_action", "value": 70452.0}
+{"behaviorID": 70451, "parameterID": "falling_action", "value": 70452.0}
+{"behaviorID": 70456, "parameterID": "duration", "value": 0.0}
+{"behaviorID": 70456, "parameterID": "to_target", "value": 1.0}
+{"behaviorID": 70455, "parameterID": "behavior 1", "value": 70456.0}
+{"behaviorID": 70458, "parameterID": "clear_provided_target", "value": 1.0}
+{"behaviorID": 70459, "parameterID": "behavior 1", "value": 70460.0}
+{"behaviorID": 70461, "parameterID": "dir_angle_xz", "value": 0.0}
+{"behaviorID": 70461, "parameterID": "dir_angle_y", "value": 0.0}
+{"behaviorID": 70463, "parameterID": "duration", "value": 0.25999999046325684}
+{"behaviorID": 70463, "parameterID": "forward", "value": 0.5}
+{"behaviorID": 70463, "parameterID": "left", "value": 0.0}
+{"behaviorID": 70463, "parameterID": "move_target", "value": 0.0}
+{"behaviorID": 70463, "parameterID": "relative", "value": 1.0}
+{"behaviorID": 70463, "parameterID": "yaw", "value": 0.0}
+{"behaviorID": 70463, "parameterID": "yaw_abs", "value": 0.0}
+{"behaviorID": 70462, "parameterID": "max damage", "value": 70463.0}
+{"behaviorID": 70462, "parameterID": "min damage", "value": 70463.0}
+{"behaviorID": 70461, "parameterID": "dir_force", "value": 70462.0}
+{"behaviorID": 70461, "parameterID": "max damage", "value": 2.0}
+{"behaviorID": 70461, "parameterID": "min damage", "value": 2.0}
+{"behaviorID": 70465, "parameterID": "interrupt_attack", "value": 1.0}
+{"behaviorID": 70465, "parameterID": "interrupt_block", "value": 0.0}
+{"behaviorID": 70465, "parameterID": "interrupt_charge", "value": 1.0}
+{"behaviorID": 70465, "parameterID": "target", "value": 1.0}
+{"behaviorID": 70464, "parameterID": "behavior 1", "value": 70465.0}
+{"behaviorID": 70466, "parameterID": "angle", "value": 45.0}
+{"behaviorID": 70466, "parameterID": "caster", "value": 0.0}
+{"behaviorID": 70466, "parameterID": "ignore_self", "value": 0.0}
+{"behaviorID": 70466, "parameterID": "relative", "value": 0.0}
+{"behaviorID": 70466, "parameterID": "strength", "value": 70462.0}
+{"behaviorID": 70466, "parameterID": "time_ms", "value": 0.5}
+{"behaviorID": 70464, "parameterID": "behavior 2", "value": 70466.0}
+{"behaviorID": 70468, "parameterID": "cant_attack", "value": 1.0}
+{"behaviorID": 70468, "parameterID": "cant_equip", "value": 1.0}
+{"behaviorID": 70468, "parameterID": "cant_interact", "value": 1.0}
+{"behaviorID": 70468, "parameterID": "cant_move", "value": 1.0}
+{"behaviorID": 70468, "parameterID": "cant_turn", "value": 1.0}
+{"behaviorID": 70468, "parameterID": "stun_caster", "value": 0.0}
+{"behaviorID": 70467, "parameterID": "action", "value": 70468.0}
+{"behaviorID": 70467, "parameterID": "duration", "value": 0.5}
+{"behaviorID": 70464, "parameterID": "behavior 3", "value": 70467.0}
+{"behaviorID": 70461, "parameterID": "on_fail_armor", "value": 70464.0}
+{"behaviorID": 70470, "parameterID": "interrupt_attack", "value": 1.0}
+{"behaviorID": 70470, "parameterID": "interrupt_block", "value": 0.0}
+{"behaviorID": 70470, "parameterID": "interrupt_charge", "value": 1.0}
+{"behaviorID": 70470, "parameterID": "target", "value": 1.0}
+{"behaviorID": 70469, "parameterID": "behavior 1", "value": 70470.0}
+{"behaviorID": 70471, "parameterID": "angle", "value": 45.0}
+{"behaviorID": 70471, "parameterID": "caster", "value": 0.0}
+{"behaviorID": 70471, "parameterID": "ignore_self", "value": 0.0}
+{"behaviorID": 70471, "parameterID": "relative", "value": 0.0}
+{"behaviorID": 70471, "parameterID": "strength", "value": 70462.0}
+{"behaviorID": 70471, "parameterID": "time_ms", "value": 0.5}
+{"behaviorID": 70469, "parameterID": "behavior 2", "value": 70471.0}
+{"behaviorID": 70473, "parameterID": "cant_attack", "value": 1.0}
+{"behaviorID": 70473, "parameterID": "cant_equip", "value": 1.0}
+{"behaviorID": 70473, "parameterID": "cant_interact", "value": 1.0}
+{"behaviorID": 70473, "parameterID": "cant_move", "value": 1.0}
+{"behaviorID": 70473, "parameterID": "cant_turn", "value": 1.0}
+{"behaviorID": 70473, "parameterID": "stun_caster", "value": 0.0}
+{"behaviorID": 70472, "parameterID": "action", "value": 70473.0}
+{"behaviorID": 70472, "parameterID": "duration", "value": 0.5}
+{"behaviorID": 70469, "parameterID": "behavior 3", "value": 70472.0}
+{"behaviorID": 70461, "parameterID": "on_success", "value": 70469.0}
+{"behaviorID": 70461, "parameterID": "use_caster_velocity", "value": 0.0}
+{"behaviorID": 70461, "parameterID": "velocity_multiplier", "value": 1.0}
+{"behaviorID": 70459, "parameterID": "behavior 2", "value": 70461.0}
+{"behaviorID": 70458, "parameterID": "LOT_ID", "value": 49186.0}
+{"behaviorID": 70474, "parameterID": "action", "value": 13.0}
+{"behaviorID": 70474, "parameterID": "delay", "value": 0.6000000238418579}
+{"behaviorID": 70458, "parameterID": "max_distance", "value": 43.0}
+{"behaviorID": 70458, "parameterID": "offset_x", "value": 0.0}
+{"behaviorID": 70458, "parameterID": "offset_y", "value": 3.0}
+{"behaviorID": 70458, "parameterID": "offset_z", "value": 0.0}
+{"behaviorID": 70476, "parameterID": "duration", "value": 0.25999999046325684}
+{"behaviorID": 70476, "parameterID": "forward", "value": 0.5}
+{"behaviorID": 70476, "parameterID": "left", "value": 0.0}
+{"behaviorID": 70476, "parameterID": "move_target", "value": 0.0}
+{"behaviorID": 70476, "parameterID": "relative", "value": 1.0}
+{"behaviorID": 70476, "parameterID": "yaw", "value": 0.0}
+{"behaviorID": 70476, "parameterID": "yaw_abs", "value": 0.0}
+{"behaviorID": 70475, "parameterID": "LOT_ID", "value": 70476.0}
+{"behaviorID": 70475, "parameterID": "projectile_speed", "value": 50.0}
+{"behaviorID": 70475, "parameterID": "projectile_type", "value": 2.0}
+{"behaviorID": 70458, "parameterID": "projectile_speed", "value": 100.0}
+{"behaviorID": 70458, "parameterID": "projectile_type", "value": 2.0}
+{"behaviorID": 70458, "parameterID": "rotate_x_degrees", "value": 0.0}
+{"behaviorID": 70458, "parameterID": "spread_angle", "value": 20.0}
+{"behaviorID": 70458, "parameterID": "spread_count", "value": 4.0}
+{"behaviorID": 70458, "parameterID": "spread_z_load_fudge", "value": 0.0}
+{"behaviorID": 70458, "parameterID": "track_radius", "value": 5.0}
+{"behaviorID": 70458, "parameterID": "track_target", "value": 0.0}
+{"behaviorID": 70458, "parameterID": "use_high_arc", "value": 0.0}
+{"behaviorID": 70458, "parameterID": "use_mouseposit", "value": 0.0}
+{"behaviorID": 70458, "parameterID": "use_prediction", "value": 0.0}
+{"behaviorID": 70457, "parameterID": "action", "value": 70458.0}
+{"behaviorID": 70457, "parameterID": "delay", "value": 0.25}
+{"behaviorID": 70457, "parameterID": "ignore_interrupts", "value": 0.0}
+{"behaviorID": 70457, "parameterID": "num_intervals", "value": 1.0}
+{"behaviorID": 70455, "parameterID": "behavior 2", "value": 70457.0}
+{"behaviorID": 70454, "parameterID": "action", "value": 70455.0}
+{"behaviorID": 70477, "parameterID": "action", "value": 70478.0}
+{"behaviorID": 70477, "parameterID": "duration", "value": 2.5}
+{"behaviorID": 70454, "parameterID": "angle", "value": 280.0}
+{"behaviorID": 70454, "parameterID": "angle_weight", "value": 1.0}
+{"behaviorID": 70454, "parameterID": "check_env", "value": 0.0}
+{"behaviorID": 70454, "parameterID": "distance_weight", "value": 0.0}
+{"behaviorID": 70454, "parameterID": "height", "value": 2.200000047683716}
+{"behaviorID": 70454, "parameterID": "lower_bound", "value": -15.0}
+{"behaviorID": 70454, "parameterID": "max range", "value": 40.0}
+{"behaviorID": 70454, "parameterID": "max targets", "value": 1.0}
+{"behaviorID": 70454, "parameterID": "method", "value": 1.0}
+{"behaviorID": 70454, "parameterID": "min range", "value": 0.0}
+{"behaviorID": 70454, "parameterID": "miss action", "value": 70457.0}
+{"behaviorID": 70454, "parameterID": "offset_x", "value": 0.0}
+{"behaviorID": 70454, "parameterID": "offset_y", "value": 0.0}
+{"behaviorID": 70454, "parameterID": "offset_z", "value": 0.0}
+{"behaviorID": 70454, "parameterID": "target_enemy", "value": 1.0}
+{"behaviorID": 70454, "parameterID": "target_friend", "value": 0.0}
+{"behaviorID": 70454, "parameterID": "target_self", "value": 0.0}
+{"behaviorID": 70454, "parameterID": "target_team", "value": 0.0}
+{"behaviorID": 70454, "parameterID": "upper_bound", "value": 15.0}
+{"behaviorID": 70454, "parameterID": "use_attack_priority", "value": 1.0}
+{"behaviorID": 70454, "parameterID": "use_picked_target", "value": 1.0}
+{"behaviorID": 70454, "parameterID": "use_target_position", "value": 0.0}
+{"behaviorID": 70453, "parameterID": "behavior 1", "value": 70454.0}
+{"behaviorID": 70480, "parameterID": "cant_attack", "value": 1.0}
+{"behaviorID": 70480, "parameterID": "cant_equip", "value": 1.0}
+{"behaviorID": 70480, "parameterID": "cant_interact", "value": 1.0}
+{"behaviorID": 70480, "parameterID": "cant_move", "value": 1.0}
+{"behaviorID": 70480, "parameterID": "cant_turn", "value": 1.0}
+{"behaviorID": 70480, "parameterID": "stun_caster", "value": 1.0}
+{"behaviorID": 70479, "parameterID": "action", "value": 70480.0}
+{"behaviorID": 70479, "parameterID": "duration", "value": 0.5}
+{"behaviorID": 70453, "parameterID": "behavior 2", "value": 70479.0}
+{"behaviorID": 70451, "parameterID": "ground_action", "value": 70453.0}
+{"behaviorID": 70451, "parameterID": "jetpack_action", "value": 70452.0}
+{"behaviorID": 70451, "parameterID": "jump_action", "value": 70452.0}

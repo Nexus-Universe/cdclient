@@ -4261,7 +4261,7 @@
 {"objectTemplate": 49031, "skillID": 360, "castOnType": 1, "AICombatWeight": null}
 {"objectTemplate": 49031, "skillID": 370, "castOnType": 1, "AICombatWeight": null}
 {"objectTemplate": 49031, "skillID": 378, "castOnType": 1, "AICombatWeight": null}
-{"objectTemplate": 49031, "skillID": 1848, "castOnType": 0, "AICombatWeight": null}
+{"objectTemplate": 49031, "skillID": 1889, "castOnType": 0, "AICombatWeight": null}
 {"objectTemplate": 49032, "skillID": 1826, "castOnType": 3, "AICombatWeight": null}
 {"objectTemplate": 49042, "skillID": 361, "castOnType": 1, "AICombatWeight": null}
 {"objectTemplate": 49042, "skillID": 1827, "castOnType": 0, "AICombatWeight": null}
@@ -4442,3 +4442,8 @@
 {"objectTemplate": 49184, "skillID": 378, "castOnType": 1, "AICombatWeight": null}
 {"objectTemplate": 49045, "skillID": 369, "castOnType": 1, "AICombatWeight": null}
 {"objectTemplate": 49100, "skillID": 369, "castOnType": 1, "AICombatWeight": null}
+{"objectTemplate": 49185, "skillID": 363, "castOnType": 1, "AICombatWeight": null}
+{"objectTemplate": 49185, "skillID": 370, "castOnType": 1, "AICombatWeight": null}
+{"objectTemplate": 49185, "skillID": 1119, "castOnType": 1, "AICombatWeight": null}
+{"objectTemplate": 49185, "skillID": 1890, "castOnType": 0, "AICombatWeight": null}
+{"objectTemplate": 49186, "skillID": 1478, "castOnType": null, "AICombatWeight": null}
