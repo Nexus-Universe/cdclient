@@ -6568,7 +6568,7 @@
 {"itemid": 49028, "LootTableIndex": 914, "id": 119458, "MissionDrop": 0, "sortPriority": 0}
 {"itemid": 12667, "LootTableIndex": 913, "id": 119459, "MissionDrop": 0, "sortPriority": 10}
 {"itemid": 2996, "LootTableIndex": 913, "id": 119460, "MissionDrop": 0, "sortPriority": 0}
-{"itemid": 49032, "LootTableIndex": 759, "id": 119461, "MissionDrop": 0, "sortPriority": 0}
+{"itemid": 49032, "LootTableIndex": 759, "id": 119461, "MissionDrop": 0, "sortPriority": 580}
 {"itemid": 49005, "LootTableIndex": 915, "id": 119462, "MissionDrop": 0, "sortPriority": 0}
 {"itemid": 49033, "LootTableIndex": 916, "id": 119463, "MissionDrop": 1, "sortPriority": 0}
 {"itemid": 49034, "LootTableIndex": 917, "id": 119464, "MissionDrop": 1, "sortPriority": 0}
@@ -6682,3 +6682,4 @@
 {"itemid": 38270, "LootTableIndex": 938, "id": 119581, "MissionDrop": 0, "sortPriority": 0}
 {"itemid": 38105, "LootTableIndex": 938, "id": 119582, "MissionDrop": 0, "sortPriority": 0}
 {"itemid": 49184, "LootTableIndex": 926, "id": 119583, "MissionDrop": 0, "sortPriority": 0}
+{"itemid": 49185, "LootTableIndex": 913, "id": 119584, "MissionDrop": 0, "sortPriority": 24}
